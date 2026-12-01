@@ -89,22 +89,11 @@ np.savez_compressed('fit_results.npz', D=result.D, f=result.f,
                     success=result.success, r2=result.r2, mse=result.mse)
 ```
 
-## Changes from the supplied script
-
-See [CHANGELOG.md](CHANGELOG.md). The new API replaces `fit_dats` and the old `arg` object; it is not a drop-in replacement. Parameter estimates may differ due to corrected normalization, initialization, constraints, optimizer scaling and failure handling. No claim of numerical equivalence to the legacy script is made.
 
 ## Attribution and licensing
-
-Original code: Oliver Gurney-Champion, September 2020 (https://github.com/oliverchampion/IVIMNET), based on Sebastiano Barbieri (https://github.com/sebbarb/deep_ivim). Refactored December 2026.
 
 Relevant publications:
 
 - Kaandorp et al., *Improved unsupervised physics-informed deep learning for intravoxel incoherent motion modeling and evaluation in pancreatic cancer patients*, Magnetic Resonance in Medicine (2021). https://doi.org/10.1002/mrm.28852
 - Barbieri et al., *Deep learning how to fit an intravoxel incoherent motion model to diffusion-weighted MRI*, Magnetic Resonance in Medicine. https://doi.org/10.1002/mrm.27910 (also https://arxiv.org/abs/1903.00095).
 - Earlier Bayesian reference cited in the supplied code: https://doi.org/10.1002/mrm.25765.
-
-**Before public release:** upstream IVIMNET is marked GPL-3.0. Confirm the exact source revision, copyright permissions for all modifications, and applicable license notices (including the earlier deep_ivim source). No new license grant is asserted by this draft. Add the verified license and any required notices before publishing. Do not substitute an MIT license without permission.
-
-## Research use
-
-Synthetic tests check implementation behavior, not clinical validity. Validate against your acquisition protocol, noise model, and reference data before scientific or clinical interpretation. Not validated for clinical decision-making.
