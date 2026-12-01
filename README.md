@@ -1,6 +1,6 @@
 # IVIM fitting
 
-Python tools for voxelwise intravoxel incoherent motion (IVIM) parameter estimation using nonlinear least squares, segmented fitting and empirical Bayesian maximum a posteriori (MAP) estimation. Adapted from the supplied `fitting_algorithms.py` by Oliver Gurney-Champion, based on Sebastiano Barbieri's work.
+Python tools for voxelwise intravoxel incoherent motion (IVIM) parameter estimation using nonlinear least squares, segmented fitting and empirical Bayesian maximum a posteriori (MAP) estimation. Adapted from Kaandorp et al., *Improved unsupervised physics-informed deep learning for intravoxel incoherent motion modeling and evaluation in pancreatic cancer patients*, Magnetic Resonance in Medicine (2021). https://doi.org/10.1002/mrm.28852
 
 ## Installation
 
